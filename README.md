@@ -1,3 +1,4 @@
+[![CI](https://github.com/khadijaakram229-debug/my-first-devops-app/actions/workflows/ci.yml/badge.svg)](https://github.com/khadijaakram229-debug/my-first-devops-app/actions/workflows/ci.yml)
 # My First DevOps App
 
 A simple containerized Python Flask web application built as my first DevOps portfolio project.
